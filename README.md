@@ -24,8 +24,20 @@ reutilizable: el usuario define una vez la secuencia de bloques, la aplica a tod
 archivo y exporta el resultado a Excel. La configuración se guarda como JSON para
 reutilizarla o compartirla.
 
-> _Sugerencia: agrega aquí una captura o GIF de la app —_ `docs/screenshot.png` _—
-> para que el README luzca en el portafolio._
+## Vista previa
+
+![Generador de Descripciones Pro — modo claro](docs/screenshot-light.png)
+
+<details>
+<summary>Ver en modo oscuro 🌙</summary>
+
+![Generador de Descripciones Pro — modo oscuro](docs/screenshot-dark.png)
+
+</details>
+
+> A la izquierda, el **constructor de bloques**; a la derecha, los **resultados**
+> con validación (la fila resaltada supera el límite de 40 caracteres).
+> _Datos de ejemplo ficticios._
 
 ---
 
